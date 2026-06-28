@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# environment secrets
+.env
+.env.*
+
+# Angular
+frontend/dist/
+frontend/.angular/
+
+# Backend builds
+backend/dist/
+
+# IDE
+.vscode/
+.idea/
